@@ -1,0 +1,8 @@
+{
+  "seconds_per_forecast_mean": 2.5760739871433804,
+  "seconds_per_forecast_max": 2.7694106101989746,
+  "context_length": 512,
+  "num_samples": 40,
+  "interval": "80% (q10-q90) from sample paths",
+  "model_source": "/home/z/my-project/models/chronos-t5-small"
+}

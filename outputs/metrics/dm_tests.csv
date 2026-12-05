@@ -1,0 +1,14 @@
+model,kind,vs_benchmark,dm_statistic,p_value,mean_sq_err_diff,significant_5pct
+chronos,true forecast,seasonal_naive_daily,-1.3291007118892455,0.18381474545950915,-0.15273879580850588,False
+drift,benchmark,seasonal_naive_daily,3.2695606999118687,0.0010771462405001452,0.48643713883812484,True
+lgbm,true forecast,seasonal_naive_daily,-4.383380373337707,1.1685182630276644e-05,-0.32777249574093803,True
+mean,benchmark,seasonal_naive_daily,-1.3996104347191365,0.16163000752670975,-0.15016874000539107,False
+naive,benchmark,seasonal_naive_daily,3.2599472998240686,0.0011143291690661754,0.48484279493882265,True
+rf,true forecast,seasonal_naive_daily,-4.8998581622010144,9.590586673099418e-07,-0.375176600690611,True
+sarima,true forecast,seasonal_naive_daily,-4.255321138438833,2.0874918222913422e-05,-0.3725553785522576,True
+sarimax_exog_future,conditional,seasonal_naive_daily,-7.181333091881918,6.90349282766863e-13,-0.8579973684994951,True
+sarimax_exog_lag,true forecast,seasonal_naive_daily,-4.45006943387279,8.584253153061569e-06,-0.37758787459879073,True
+seasonal_naive_weekly,benchmark,seasonal_naive_daily,1.2105279296963538,0.22607638023983556,0.14788664681195265,False
+xgb,true forecast,seasonal_naive_daily,-4.581423584279011,4.6182135628103835e-06,-0.3385744541002743,True
+xgb_conditional,conditional,seasonal_naive_daily,-7.18397985559128,6.771084536300102e-13,-0.8573112057795859,True
+xgb_submeter,conditional,seasonal_naive_daily,-7.18287828041018,6.825886825432416e-13,-0.857727830216462,True

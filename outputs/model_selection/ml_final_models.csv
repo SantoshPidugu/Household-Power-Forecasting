@@ -1,0 +1,6 @@
+model,family,kind,n_features,best_rounds,train_seconds
+xgb,xgb,true forecast,31,234.0,4.7
+lgbm,lgbm,true forecast,31,278.0,4.0
+rf,rf,true forecast,31,,116.1
+xgb_conditional,xgb,conditional,34,596.0,11.9
+xgb_submeter,xgb,conditional,37,1790.0,34.8

@@ -1,0 +1,79 @@
+{
+  "series_start": "2006-12-16 17:00:00",
+  "series_end": "2010-10-28 23:00:00",
+  "n_hours_train": 33895,
+  "mean_kw": 1.0905239076523205,
+  "std_kw": 0.8969070428465766,
+  "min_kw": 0.124,
+  "max_kw": 6.560533333333334,
+  "median_kw": 0.8014666666666667,
+  "quantiles_kw": {
+    "0.01": 0.169496,
+    "0.25": 0.3422666666666666,
+    "0.75": 1.5772333333333335,
+    "0.99": 3.9242533333333283
+  },
+  "pct_hours_below_0.2kw": 2.811624133353002,
+  "weekend_mean_kw": 1.2244651568939702,
+  "weekday_mean_kw": 1.0369883381358884,
+  "night_mean_00_06_kw": 0.5107033466336479,
+  "evening_mean_18_22_kw": 1.700596160681197,
+  "peak_hours_by_mean": {
+    "20": 1.89,
+    "21": 1.871,
+    "19": 1.725
+  },
+  "quiet_hours_by_mean": {
+    "4": 0.452,
+    "3": 0.453,
+    "5": 0.462
+  },
+  "seasonal_strength": {
+    "daily": {
+      "period": 24,
+      "seasonal_strength": 0.4098350471683003,
+      "trend_strength": 0.24068416025765016,
+      "seasonal_amplitude": 4.181720867820198
+    },
+    "weekly": {
+      "period": 168,
+      "seasonal_strength": 0.3042176576753215,
+      "trend_strength": 0.20318813976723504,
+      "seasonal_amplitude": 4.354007954465292
+    }
+  },
+  "stationarity_tests": [
+    {
+      "series": "level (no differencing)",
+      "ADF_statistic": -8.981578518732041,
+      "ADF_p_value": 7.28587747490303e-15,
+      "KPSS_statistic": 8.424295364694737,
+      "KPSS_p_value": 0.01,
+      "verdict": "ambiguous"
+    },
+    {
+      "series": "first difference (d=1)",
+      "ADF_statistic": -21.89918513679826,
+      "ADF_p_value": 0.0,
+      "KPSS_statistic": 0.07982409994092436,
+      "KPSS_p_value": 0.1,
+      "verdict": "stationary"
+    },
+    {
+      "series": "seasonal difference (D=1, m=24)",
+      "ADF_statistic": -22.87400529369325,
+      "ADF_p_value": 0.0,
+      "KPSS_statistic": 0.00394017222945368,
+      "KPSS_p_value": 0.1,
+      "verdict": "stationary"
+    },
+    {
+      "series": "seasonal + first difference (D=1, d=1)",
+      "ADF_statistic": -27.213886020936155,
+      "ADF_p_value": 0.0,
+      "KPSS_statistic": 0.025536851702429076,
+      "KPSS_p_value": 0.1,
+      "verdict": "stationary"
+    }
+  ]
+}

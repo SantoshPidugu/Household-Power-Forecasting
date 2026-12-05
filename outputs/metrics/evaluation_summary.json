@@ -1,0 +1,94 @@
+{
+  "n_models": 14,
+  "best_benchmark_by_mae": "seasonal_naive_daily",
+  "best_benchmark_mae": 0.6201817956349206,
+  "best_benchmark_rmse": 0.9266708690318454,
+  "best_benchmark_mase": 0.9699402078600227,
+  "best_overall_model_by_mae": "sarimax_exog_future",
+  "best_overall_mae": 0.016684554580363463,
+  "best_true_model_by_mae": "sarimax_exog_lag",
+  "dm_vs_best_benchmark": {
+    "chronos": {
+      "p": 0.18381474545950915,
+      "sig": false
+    },
+    "drift": {
+      "p": 0.0010771462405001452,
+      "sig": true
+    },
+    "lgbm": {
+      "p": 1.1685182630276644e-05,
+      "sig": true
+    },
+    "mean": {
+      "p": 0.16163000752670975,
+      "sig": false
+    },
+    "naive": {
+      "p": 0.0011143291690661754,
+      "sig": true
+    },
+    "rf": {
+      "p": 9.590586673099418e-07,
+      "sig": true
+    },
+    "sarima": {
+      "p": 2.0874918222913422e-05,
+      "sig": true
+    },
+    "sarimax_exog_future": {
+      "p": 6.90349282766863e-13,
+      "sig": true
+    },
+    "sarimax_exog_lag": {
+      "p": 8.584253153061569e-06,
+      "sig": true
+    },
+    "seasonal_naive_weekly": {
+      "p": 0.22607638023983556,
+      "sig": false
+    },
+    "xgb": {
+      "p": 4.6182135628103835e-06,
+      "sig": true
+    },
+    "xgb_conditional": {
+      "p": 6.771084536300102e-13,
+      "sig": true
+    },
+    "xgb_submeter": {
+      "p": 6.825886825432416e-13,
+      "sig": true
+    }
+  },
+  "coverage": [
+    {
+      "model": "chronos",
+      "interval": "80%",
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.5610119047619048,
+      "mean_interval_width_kw": 0.8094725888665943
+    },
+    {
+      "model": "sarima",
+      "interval": "95%",
+      "nominal_coverage": 0.95,
+      "empirical_coverage": 0.9330357142857143,
+      "mean_interval_width_kw": 2.492724251318916
+    },
+    {
+      "model": "sarimax_exog_future",
+      "interval": "95%",
+      "nominal_coverage": 0.95,
+      "empirical_coverage": 0.9449404761904762,
+      "mean_interval_width_kw": 0.08548106852795131
+    },
+    {
+      "model": "sarimax_exog_lag",
+      "interval": "95%",
+      "nominal_coverage": 0.95,
+      "empirical_coverage": 0.9330357142857143,
+      "mean_interval_width_kw": 2.4863863592798117
+    }
+  ]
+}

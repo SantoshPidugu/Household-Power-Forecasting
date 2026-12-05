@@ -1,0 +1,5 @@
+series,ADF_statistic,ADF_p_value,KPSS_statistic,KPSS_p_value,verdict
+level (no differencing),-8.981578518732041,7.28587747490303e-15,8.424295364694737,0.01,ambiguous
+first difference (d=1),-21.89918513679826,0.0,0.07982409994092436,0.1,stationary
+"seasonal difference (D=1, m=24)",-22.87400529369325,0.0,0.00394017222945368,0.1,stationary
+"seasonal + first difference (D=1, d=1)",-27.213886020936155,0.0,0.025536851702429076,0.1,stationary

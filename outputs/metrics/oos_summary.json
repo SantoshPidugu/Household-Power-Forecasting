@@ -1,0 +1,47 @@
+{
+  "origin": "2010-11-25 23:00:00",
+  "hours_available_after_origin": 22,
+  "metrics": [
+    {
+      "model": "chronos",
+      "kind": "oos illustration",
+      "MAE": 0.23804665760704963,
+      "RMSE": 0.34808877415015677,
+      "MASE": NaN,
+      "Bias": -0.004056669459198439,
+      "sMAPE": 19.421719664835837,
+      "n_hours_evaluated": 22
+    },
+    {
+      "model": "xgb",
+      "kind": "oos illustration",
+      "MAE": 0.30715859564651143,
+      "RMSE": 0.4087006794073826,
+      "MASE": NaN,
+      "Bias": 0.08549954908905609,
+      "sMAPE": 29.61644077622006,
+      "n_hours_evaluated": 22
+    },
+    {
+      "model": "sarima",
+      "kind": "oos illustration",
+      "MAE": 0.33878103816292665,
+      "RMSE": 0.4112377543691267,
+      "MASE": NaN,
+      "Bias": 0.014805341214667115,
+      "sMAPE": 34.224046593060486,
+      "n_hours_evaluated": 22
+    },
+    {
+      "model": "seasonal_naive_daily",
+      "kind": "oos illustration",
+      "MAE": 0.4489651515151515,
+      "RMSE": 0.5717956482729109,
+      "MASE": NaN,
+      "Bias": -0.1837045454545455,
+      "sMAPE": 44.36741343975419,
+      "n_hours_evaluated": 22
+    }
+  ],
+  "chronos_source": "/home/z/my-project/models/chronos-t5-small"
+}

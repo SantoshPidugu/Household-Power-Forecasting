@@ -1,0 +1,84 @@
+{
+  "raw_rows": 2075259,
+  "raw_start": "2006-12-16 17:24:00",
+  "raw_end": "2010-11-26 21:02:00",
+  "missing_target_minute_rows": 25979,
+  "missing_target_minute_pct": 1.2518437457686005,
+  "minutes_with_any_missing_value": 25979,
+  "hourly_rows": 34589,
+  "hourly_start": "2006-12-16 17:00:00",
+  "hourly_end": "2010-11-26 21:00:00",
+  "hours_partially_measured": 83,
+  "gap_summary_before_interpolation": {
+    "missing_hours": 421,
+    "total_hours": 34589,
+    "missing_pct": 1.2171499609702505,
+    "n_gaps": 8,
+    "n_gaps_over_3h": 7,
+    "n_gaps_over_24h": 6,
+    "longest_gaps": [
+      {
+        "start": "2010-08-17 22:00:00",
+        "end": "2010-08-22 20:00:00",
+        "hours": 119
+      },
+      {
+        "start": "2010-09-25 04:00:00",
+        "end": "2010-09-28 18:00:00",
+        "hours": 87
+      },
+      {
+        "start": "2007-04-28 01:00:00",
+        "end": "2007-04-30 13:00:00",
+        "hours": 61
+      },
+      {
+        "start": "2009-06-13 01:00:00",
+        "end": "2009-06-15 06:00:00",
+        "hours": 54
+      },
+      {
+        "start": "2010-01-12 15:00:00",
+        "end": "2010-01-14 18:00:00",
+        "hours": 52
+      },
+      {
+        "start": "2010-03-20 04:00:00",
+        "end": "2010-03-21 12:00:00",
+        "hours": 33
+      },
+      {
+        "start": "2009-08-13 05:00:00",
+        "end": "2009-08-13 18:00:00",
+        "hours": 14
+      },
+      {
+        "start": "2007-07-15 17:00:00",
+        "end": "2007-07-15 17:00:00",
+        "hours": 1
+      }
+    ]
+  },
+  "gap_filled_hours_total": 421,
+  "gap_filled_hours_2007": 62,
+  "gap_filled_hours_2008": 0,
+  "gap_filled_hours_2009": 68,
+  "gap_filled_hours_2010": 291,
+  "interpolated_hours_after_series_end_excluded": "interpolation is limited to internal gaps (limit_area='inside')",
+  "series_end_used_for_modelling": "2010-11-25 23:00:00",
+  "train_period": [
+    "2006-12-16 17:00:00",
+    "2010-10-28 23:00:00"
+  ],
+  "train_hours": 33895,
+  "test_period": [
+    "2010-10-29 00:00:00",
+    "2010-11-25 23:00:00"
+  ],
+  "test_hours": 672,
+  "test_gap_filled_hours": 0,
+  "train_gap_filled_hours": 421,
+  "sarimax_window_gap_filled_hours": 291,
+  "train_hours_with_partial_minutes": 503,
+  "test_hours_with_partial_minutes": 0
+}
